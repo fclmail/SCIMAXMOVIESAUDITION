@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SCIMAX MOVIES AUDITION</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:#000;
+    overflow-y:scroll;
+    overflow-x:hidden;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    text-align:center;
+}
+
+/* ================= NEON SCROLL BAR ================= */
+
+::-webkit-scrollbar {
+    width: 18px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000;
+    box-shadow: inset 0 0 10px #00f7ff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #00f7ff, #ff00ff, #00ff66);
+    border-radius: 20px;
+    box-shadow:
+        0 0 10px #00f7ff,
+        0 0 20px #ff00ff,
+        0 0 30px #00ff66;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #ffffff, #00f7ff, #ff00ff);
+    box-shadow:
+        0 0 15px #ffffff,
+        0 0 25px #00f7ff,
+        0 0 35px #ff00ff;
+}
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #00f7ff #000;
+}
+
+/* ================= MAIN STYLE ================= */
+
+.container{
+    position:relative;
+    z-index:5;
+    width:100%;
+    padding-top:30px;
+}
+
+h1{
+    font-size:85px;
+    font-weight:900;
+    margin:0;
+    color:#00e5ff;
+    text-shadow:
+        0 0 10px #00e5ff,
+        0 0 20px #00e5ff,
+        0 0 40px #00e5ff;
+    animation:flash 0.9s infinite;
+}
+
+.subtitle{
+    font-size:45px;
+    font-weight:900;
+    margin-top:20px;
+    color:#ffcc00;
+    text-shadow:
+        0 0 10px #ffcc00,
+        0 0 20px #ff6600;
+}
+
+.feature{
+    font-size:55px;
+    font-weight:900;
+    margin-top:30px;
+    color:#ff4444;
+    text-shadow:
+        0 0 10px #ff0000,
+        0 0 25px #ff0000;
+    animation:flash 1s infinite;
+}
+
+.reserve{
+    font-size:42px;
+    font-weight:900;
+    margin-top:30px;
+    color:#00ff99;
+    text-shadow:
+        0 0 10px #00ff99,
+        0 0 20px #00ff99;
+}
+
+.payments{
+    font-size:38px;
+    font-weight:900;
+    margin-top:35px;
+    line-height:1.8;
+    color:#ffffff;
+}
+
+.timer-title{
+    margin-top:40px;
+    font-size:55px;
+    font-weight:900;
+    color:#ff0000;
+    text-shadow:
+        0 0 10px #ff0000,
+        0 0 20px #ff0000;
+    animation:flash 0.5s infinite;
+}
+
+#countdown{
+    margin-top:20px;
+    font-size:60px;
+    font-weight:900;
+    color:#ffffff;
+    text-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 30px #00ffff;
+}
+
+.email-section{
+    margin-top:50px;
+}
+
+.email-title{
+    font-size:40px;
+    font-weight:900;
+    margin-bottom:20px;
+    color:#ffcc00;
+}
+
+input{
+    width:500px;
+    max-width:85%;
+    padding:22px;
+    border-radius:20px;
+    border:none;
+    font-size:24px;
+    font-weight:900;
+    text-align:center;
+}
+
+button{
+    margin-top:25px;
+    padding:22px 65px;
+    border:none;
+    border-radius:20px;
+    background:#ff0000;
+    color:white;
+    font-size:30px;
+    font-weight:900;
+    cursor:pointer;
+    box-shadow:0 0 20px #ff0000;
+    animation:flash 1s infinite;
+}
+
+.note{
+    margin-top:35px;
+    font-size:28px;
+    font-weight:900;
+    color:#00ff99;
+    line-height:1.6;
+}
+
+.floating{
+    position:absolute;
+    animation:floatUp linear infinite;
+    opacity:0.95;
+    z-index:1;
+}
+
+@keyframes flash{
+    0%{opacity:1;}
+    50%{opacity:0.45;}
+    100%{opacity:1;}
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(110vh) rotate(0deg);
+    }
+    100%{
+        transform:translateY(-130vh) rotate(360deg);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="floating" style="left:5%; font-size:40px; animation-duration:12s;">🎬</div>
+<div class="floating" style="left:15%; font-size:90px; animation-duration:18s;">🎥</div>
+<div class="floating" style="left:28%; font-size:60px; animation-duration:14s;">🍿</div>
+<div class="floating" style="left:40%; font-size:120px; animation-duration:20s;">📽️</div>
+<div class="floating" style="left:55%; font-size:50px; animation-duration:13s;">🎞️</div>
+<div class="floating" style="left:68%; font-size:100px; animation-duration:22s;">🎬</div>
+<div class="floating" style="left:80%; font-size:70px; animation-duration:15s;">🎥</div>
+<div class="floating" style="left:92%; font-size:45px; animation-duration:17s;">🍿</div>
+
+<div class="container">
+
+    <h1>SCIMAX MOVIES AUDITION</h1>
+
+    <div class="subtitle">📽️🎥🎞️🍿🎬🎥</div>
+
+    <div class="feature">
+        ADVENTURES OF ZORTAN
+        <br>
+        SCI-FI ACTION FEATURE FILM
+    </div>
+
+    <div class="reserve">
+        RESERVE YOUR TIME SLOT ONLINE
+    </div>
+
+    <div class="payments">
+        VISA • MASTERCARD • AMERICAN EXPRESS • CRYPTO
+    </div>
+
+    <div class="timer-title">
+        LIMITED SPOTS AVAILABLE
+        <br>
+        PAYED AUDITION DATE
+        <br>
+        MAY 30 2026
+    </div>
+
+    <div id="countdown"></div>
+
+    <div class="email-section">
+
+        <div class="email-title">
+            ENTER YOUR EMAIL TO RESERVE YOUR AUDITION SLOT
+        </div>
+
+        <form>
+            <input type="email" placeholder="ENTER EMAIL ADDRESS" required>
+            <br>
+            <button type="submit">RESERVE AUDITION NOW</button>
+        </form>
+
+    </div>
+
+    <div class="note">
+        INSTANT CONFIRMATION SENT TO YOUR EMAIL
+    </div>
+
+</div>
+
+<script>
+
+const endDate = new Date("May 30, 2026 23:59:59").getTime();
+
+function updateCountdown(){
+
+    const now = new Date().getTime();
+    const distance = endDate - now;
+
+    if(distance < 0){
+        document.getElementById("countdown").innerHTML = "AUDITIONS CLOSED";
+        return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    const milliseconds = distance % 1000;
+
+    document.getElementById("countdown").innerHTML =
+        days + "D " + hours + "H " + minutes + "M " + seconds + "S " + milliseconds + "MS";
+}
+
+setInterval(updateCountdown, 10);
+
+</script>
+
+</body>
+</html>
